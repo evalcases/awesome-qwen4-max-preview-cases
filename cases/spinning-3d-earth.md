@@ -14,7 +14,7 @@ A 3D Earth spinning in space with a time-and-orbit control panel, generated from
 
 ## Output
 
-[![Spinning 3D Earth — watch on VibeBench](https://files.evalcases.com/cases/spinning-3d-earth/video-1-poster-2b3efbffa5d2.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
+[![Spinning 3D Earth — watch on VibeBench](https://files.evalcases.com/cases/spinning-3d-earth/poster-745e67a3960b.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/spinning-3d-earth)
 
