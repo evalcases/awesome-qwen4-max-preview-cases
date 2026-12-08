@@ -1,6 +1,6 @@
 # Interactive 3D AI Coding Agent Explainer
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ai-coding-agent-explainer-3d
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ai-coding-agent-explainer-3d
 
 A single-file Three.js explainer of how an AI coding agent works, with step-by-step and autoplay modes, clickable parts and a context-window slider.
 
@@ -20,15 +20,15 @@ build an interactive 3D explainer of how an AI coding agent works, as a single H
 
 ## Output
 
-[![Interactive 3D AI Coding Agent Explainer — watch on EvalCases](https://files.evalcases.com/cases/ai-coding-agent-explainer-3d/video-1-poster-b2a5f2b4abdf.jpg)](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
+[![Interactive 3D AI Coding Agent Explainer — watch on VibeBench](https://files.evalcases.com/cases/ai-coding-agent-explainer-3d/video-1-poster-b2a5f2b4abdf.jpg)](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
 
 **Run metrics:** total 1200.0s
 
 **Note:** Via @dani_avila7 on X. Qwen Code, one prompt with no follow-ups, about 20 minutes; ~1,300 lines that worked on first open. Scene is a bit dark and runs at ~45 fps.
 
 ---
-[Original post](https://x.com/dani_avila7/status/2122734346427650183) by @dani_avila7 · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
+[Original post](https://x.com/dani_avila7/status/2122734346427650183) by @dani_avila7 · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

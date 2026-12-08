@@ -1,6 +1,6 @@
 # Pelican on a Zebra on a Horse SVG
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison
 
 Four models make an animated SVG of a pelican riding a zebra riding a horse.
 
@@ -35,6 +35,6 @@ an animated SVG of a pelican riding a zebra riding a horse
 > Answers will be revealed ~2 hours :)
 
 ---
-[Original post](https://x.com/RezAIT00/status/2122353119749361808) by @RezAIT00 · added to EvalCases on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison)
+[Original post](https://x.com/RezAIT00/status/2122353119749361808) by @RezAIT00 · added to VibeBench on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

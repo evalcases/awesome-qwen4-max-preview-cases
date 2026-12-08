@@ -1,6 +1,6 @@
 # Blender Ramen Stall Diorama
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/blender-ramen-stall-diorama
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/blender-ramen-stall-diorama
 
 A rainy-night Tokyo ramen stall miniature modeled procedurally through Blender MCP and rendered in Cycles, shown from two agent harnesses side by side.
 
@@ -20,9 +20,9 @@ Using only the Blender MCP tools (the blender tools you have), build a cozy nigh
 
 ## Side-by-side output
 
-[![Blender Ramen Stall Diorama — watch on EvalCases](https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-poster-93f61686af1e.jpg)](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
+[![Blender Ramen Stall Diorama — watch on VibeBench](https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-poster-93f61686af1e.jpg)](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
 
 ## What the author said
 
@@ -39,6 +39,6 @@ Using only the Blender MCP tools (the blender tools you have), build a cozy nigh
 > Using only the Blender MCP tools (the blender tools you have), build a cozy night diorama in Blender: a tiny ramen stall on a rainy street corner in Tokyo, on a square base like a miniature. Model everything procedurally with Python in Blender, do not import or generate assets. Include the wooden stall with a cloth noren curtain, paper lanterns, steaming bowls, stools, a vending machine, wet asphalt with puddles that reflect the neon signs, and falling rain. Use proper materials and warm and neon lighting, render with Cycles on the GPU. Deliver into your folder: a 1920x1080 final still, and a 6-second 24 fps 1280x720 camera move around the diorama encoded as an MP4. Check your renders by looking at them and fix what looks wrong.
 
 ---
-[Original post](https://x.com/superalesha/status/2120666965060559213) by @superalesha · added to EvalCases on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
+[Original post](https://x.com/superalesha/status/2120666965060559213) by @superalesha · added to VibeBench on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

@@ -1,10 +1,10 @@
 # Awesome Qwen 4 Max (Preview) cases
 
-The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Alibaba Cloud  
 **Released:** 2026-11-11  
-**On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
+**On VibeBench:** https://www.evalcases.com/models/qwen4-max-preview
 
 ## Cases (12)
 
@@ -44,7 +44,7 @@ Qwen 4 Max (Preview) side by side with other models. Each comparison also appear
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 
