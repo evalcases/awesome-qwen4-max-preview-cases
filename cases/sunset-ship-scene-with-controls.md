@@ -13,9 +13,9 @@ A 3D sailing ship on a sunset sea from the author's standard benchmark prompt, w
 
 ## Output
 
-[![Sunset Sailing Ship Scene — play on EvalCases](https://files.evalcases.com/cases/sunset-ship-scene-with-controls/video-1-poster-77560328275b.jpg)](https://www.evalcases.com/cases/sunset-ship-scene-with-controls)
+[![Sunset Sailing Ship Scene — watch on EvalCases](https://files.evalcases.com/cases/sunset-ship-scene-with-controls/video-1-poster-77560328275b.jpg)](https://www.evalcases.com/cases/sunset-ship-scene-with-controls)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/sunset-ship-scene-with-controls) · [Video file](https://files.evalcases.com/cases/sunset-ship-scene-with-controls/video-1-86ca5827414b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sunset-ship-scene-with-controls)
 
 **Run metrics:** total 5400.0s
 

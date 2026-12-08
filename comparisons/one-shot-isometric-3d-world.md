@@ -14,9 +14,9 @@ A one-shot isometric 3D island world, where the GA model's buildings and small p
 
 ## Side-by-side output
 
-[![One-Shot Isometric 3D World — play on EvalCases](https://files.evalcases.com/cases/one-shot-isometric-3d-world/video-1-poster-c414294be7a4.jpg)](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
+[![One-Shot Isometric 3D World — watch on EvalCases](https://files.evalcases.com/cases/one-shot-isometric-3d-world/video-1-poster-c414294be7a4.jpg)](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/one-shot-isometric-3d-world) · [Video file](https://files.evalcases.com/cases/one-shot-isometric-3d-world/video-1-40dfa066a4cb.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
 
 ## What the author said
 

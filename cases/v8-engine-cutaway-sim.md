@@ -14,9 +14,9 @@ A Three.js V8 engine cutaway with firing-order controls and engine sound synthes
 
 ## Output
 
-[![V8 Engine Cutaway Simulation — play on EvalCases](https://files.evalcases.com/cases/v8-engine-cutaway-sim/video-1-poster-a0b2708d09ba.jpg)](https://www.evalcases.com/cases/v8-engine-cutaway-sim)
+[![V8 Engine Cutaway Simulation — watch on EvalCases](https://files.evalcases.com/cases/v8-engine-cutaway-sim/video-1-poster-a0b2708d09ba.jpg)](https://www.evalcases.com/cases/v8-engine-cutaway-sim)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/v8-engine-cutaway-sim) · [Video file](https://files.evalcases.com/cases/v8-engine-cutaway-sim/video-1-d626bc6a672a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/v8-engine-cutaway-sim)
 
 **Note:** Via @ItsmeAjayKV on X. Single API call, no harness or tool calls; 84,873 tokens total (thinking + output).
 

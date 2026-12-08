@@ -13,9 +13,9 @@ A rendered 3D animation of chip benchmark results that the model refined over si
 
 ## Output
 
-[![Chip Benchmark Animation — play on EvalCases](https://files.evalcases.com/cases/chip-benchmark-animation/video-1-poster-1adf46e10d59.jpg)](https://www.evalcases.com/cases/chip-benchmark-animation)
+[![Chip Benchmark Animation — watch on EvalCases](https://files.evalcases.com/cases/chip-benchmark-animation/video-1-poster-1adf46e10d59.jpg)](https://www.evalcases.com/cases/chip-benchmark-animation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chip-benchmark-animation) · [Video file](https://files.evalcases.com/cases/chip-benchmark-animation/video-1-d64ff7b7d20b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chip-benchmark-animation)
 
 **Note:** Via @SPAC89 on X. Six self-directed improvement rounds over about a day, mostly rendering; used about 50% of a $5 Qwen plan.
 

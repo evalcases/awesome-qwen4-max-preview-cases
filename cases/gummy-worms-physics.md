@@ -14,9 +14,9 @@ Soft-body gummy worms with real physics, reached by iterating from a first promp
 
 ## Output
 
-[![Gummy Worms Physics Simulation — play on EvalCases](https://files.evalcases.com/cases/gummy-worms-physics/video-1-poster-322b5ac5e0e8.jpg)](https://www.evalcases.com/cases/gummy-worms-physics)
+[![Gummy Worms Physics Simulation — watch on EvalCases](https://files.evalcases.com/cases/gummy-worms-physics/video-1-poster-322b5ac5e0e8.jpg)](https://www.evalcases.com/cases/gummy-worms-physics)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/gummy-worms-physics) · [Video file](https://files.evalcases.com/cases/gummy-worms-physics/video-1-8e8df5cf0f68.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gummy-worms-physics)
 
 **Note:** Via @semichenkko on X. Video shows the first-prompt result and the final iteration.
 

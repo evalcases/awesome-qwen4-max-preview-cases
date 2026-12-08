@@ -14,9 +14,9 @@ An interactive 3D black hole with a glowing accretion disk and adjustable mass, 
 
 ## Output
 
-[![Interactive Black Hole Simulation — play on EvalCases](https://files.evalcases.com/cases/interactive-black-hole-simulation/video-1-poster-26d20fbe39ff.jpg)](https://www.evalcases.com/cases/interactive-black-hole-simulation)
+[![Interactive Black Hole Simulation — watch on EvalCases](https://files.evalcases.com/cases/interactive-black-hole-simulation/video-1-poster-26d20fbe39ff.jpg)](https://www.evalcases.com/cases/interactive-black-hole-simulation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/interactive-black-hole-simulation) · [Video file](https://files.evalcases.com/cases/interactive-black-hole-simulation/video-1-afb6c9dfcaa6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/interactive-black-hole-simulation)
 
 **Run metrics:** total 1560.0s
 

@@ -13,9 +13,9 @@ A montage of many demos the author ran with Qwen 4 Max during its release week.
 
 ## Output
 
-[![Qwen 4 Max Demo Reel — play on EvalCases](https://files.evalcases.com/cases/qwen4-max-demo-reel/video-1-poster-d28ea9d3ad2f.jpg)](https://www.evalcases.com/cases/qwen4-max-demo-reel)
+[![Qwen 4 Max Demo Reel — watch on EvalCases](https://files.evalcases.com/cases/qwen4-max-demo-reel/video-1-poster-d28ea9d3ad2f.jpg)](https://www.evalcases.com/cases/qwen4-max-demo-reel)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/qwen4-max-demo-reel) · [Video file](https://files.evalcases.com/cases/qwen4-max-demo-reel/video-1-6902c37fe85f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/qwen4-max-demo-reel)
 
 **Note:** Via @loktar00 on X. Author notes the model is very token-efficient.
 

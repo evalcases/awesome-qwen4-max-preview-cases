@@ -20,9 +20,9 @@ build an interactive 3D explainer of how an AI coding agent works, as a single H
 
 ## Output
 
-[![Interactive 3D AI Coding Agent Explainer — play on EvalCases](https://files.evalcases.com/cases/ai-coding-agent-explainer-3d/video-1-poster-b2a5f2b4abdf.jpg)](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
+[![Interactive 3D AI Coding Agent Explainer — watch on EvalCases](https://files.evalcases.com/cases/ai-coding-agent-explainer-3d/video-1-poster-b2a5f2b4abdf.jpg)](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d) · [Video file](https://files.evalcases.com/cases/ai-coding-agent-explainer-3d/video-1-ca6d5f4a739b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
 
 **Run metrics:** total 1200.0s
 

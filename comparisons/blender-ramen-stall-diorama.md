@@ -20,9 +20,9 @@ Using only the Blender MCP tools (the blender tools you have), build a cozy nigh
 
 ## Side-by-side output
 
-[![Blender Ramen Stall Diorama — play on EvalCases](https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-poster-93f61686af1e.jpg)](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
+[![Blender Ramen Stall Diorama — watch on EvalCases](https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-poster-93f61686af1e.jpg)](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/blender-ramen-stall-diorama) · [Video file](https://files.evalcases.com/cases/blender-ramen-stall-diorama/video-1-e8ce1d61092f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
 
 ## What the author said
 

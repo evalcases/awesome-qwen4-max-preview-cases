@@ -14,9 +14,9 @@ A clickable, labeled exploded 3D view of an electric motor with every part separ
 
 ## Output
 
-[![Exploded 3D Electric Motor — play on EvalCases](https://files.evalcases.com/cases/exploded-electric-motor/video-1-poster-e80926d84166.jpg)](https://www.evalcases.com/cases/exploded-electric-motor)
+[![Exploded 3D Electric Motor — watch on EvalCases](https://files.evalcases.com/cases/exploded-electric-motor/video-1-poster-e80926d84166.jpg)](https://www.evalcases.com/cases/exploded-electric-motor)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/exploded-electric-motor) · [Video file](https://files.evalcases.com/cases/exploded-electric-motor/video-1-24ba015c6ae1.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/exploded-electric-motor)
 
 **Note:** Via @Ubermenscchh on X. One prompt, two follow-ups.
 

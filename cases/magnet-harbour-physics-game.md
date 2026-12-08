@@ -13,9 +13,9 @@ A playable 3D physics game built from a concept image and a brief, with the rule
 
 ## Output
 
-[![Magnet Harbour Physics Game — play on EvalCases](https://files.evalcases.com/cases/magnet-harbour-physics-game/video-1-poster-0b10cddc65e6.jpg)](https://www.evalcases.com/cases/magnet-harbour-physics-game)
+[![Magnet Harbour Physics Game — watch on EvalCases](https://files.evalcases.com/cases/magnet-harbour-physics-game/video-1-poster-0b10cddc65e6.jpg)](https://www.evalcases.com/cases/magnet-harbour-physics-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/magnet-harbour-physics-game) · [Video file](https://files.evalcases.com/cases/magnet-harbour-physics-game/video-1-92ce6bed32c7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/magnet-harbour-physics-game)
 
 **Note:** Via @mhdfaran on X. Built from a concept image plus a brief; rules changed halfway through.
 

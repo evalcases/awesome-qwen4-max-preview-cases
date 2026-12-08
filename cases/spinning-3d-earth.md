@@ -14,9 +14,9 @@ A 3D Earth spinning in space with a time-and-orbit control panel, generated from
 
 ## Output
 
-[![Spinning 3D Earth — play on EvalCases](https://files.evalcases.com/cases/spinning-3d-earth/video-1-poster-2b3efbffa5d2.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
+[![Spinning 3D Earth — watch on EvalCases](https://files.evalcases.com/cases/spinning-3d-earth/video-1-poster-2b3efbffa5d2.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/spinning-3d-earth) · [Video file](https://files.evalcases.com/cases/spinning-3d-earth/video-1-a8f2a8bc6f39.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/spinning-3d-earth)
 
 **Note:** Via @iamfakhrealam on X. Qwen4-Max-Preview in Qoder, one prompt.
 

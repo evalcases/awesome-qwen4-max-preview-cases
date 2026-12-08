@@ -14,9 +14,9 @@ A playable Unity game with environments, gameplay mechanics, animations, effects
 
 ## Output
 
-[![Unity Game With Self-Testing Agent — play on EvalCases](https://files.evalcases.com/cases/unity-playable-game/video-1-poster-b137049955d0.jpg)](https://www.evalcases.com/cases/unity-playable-game)
+[![Unity Game With Self-Testing Agent — watch on EvalCases](https://files.evalcases.com/cases/unity-playable-game/video-1-poster-b137049955d0.jpg)](https://www.evalcases.com/cases/unity-playable-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/unity-playable-game) · [Video file](https://files.evalcases.com/cases/unity-playable-game/video-1-6bc48075b411.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/unity-playable-game)
 
 **Note:** Via @intheworldofai on X. The model ran the game in Unity and iterated on gameplay, camera, lighting and animation by itself.
 

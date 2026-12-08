@@ -13,9 +13,9 @@ A synthwave 3D racing game on a neon grid, built to test Qwen 4 Max on 3D and ga
 
 ## Output
 
-[![Neon Grid Racing Game — play on EvalCases](https://files.evalcases.com/cases/neon-grid-racer/video-1-poster-85a19e5d392e.jpg)](https://www.evalcases.com/cases/neon-grid-racer)
+[![Neon Grid Racing Game — watch on EvalCases](https://files.evalcases.com/cases/neon-grid-racer/video-1-poster-85a19e5d392e.jpg)](https://www.evalcases.com/cases/neon-grid-racer)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/neon-grid-racer) · [Video file](https://files.evalcases.com/cases/neon-grid-racer/video-1-dad81bf56abe.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/neon-grid-racer)
 
 **Note:** Via @tec_aryan on X.
 
