@@ -8,7 +8,7 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 **Released:** 2026-11-11  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
 
-## Cases (12)
+## Cases (27)
 
 <table>
 <tr>
@@ -29,9 +29,32 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-coding-agent-explainer-3d"><img src="assets/thumbs/ai-coding-agent-explainer-3d.jpg" width="200" alt="Interactive 3D AI Coding Agent Explainer"></a><br><a href="cases/ai-coding-agent-explainer-3d.md">Interactive 3D AI Coding Agent Explainer</a> · 👍 110</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/v8-engine-cutaway-sim"><img src="assets/thumbs/v8-engine-cutaway-sim.jpg" width="200" alt="V8 Engine Cutaway Simulation"></a><br><a href="cases/v8-engine-cutaway-sim.md">V8 Engine Cutaway Simulation</a> · 👍 102</td>
 </tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hangzhou-west-lake-3d"><img src="assets/thumbs/hangzhou-west-lake-3d.jpg" width="200" alt="Hangzhou West Lake 3D City"></a><br><a href="cases/hangzhou-west-lake-3d.md">Hangzhou West Lake 3D City</a> · 👍 82</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/autumn-forest-koi-pond"><img src="assets/thumbs/autumn-forest-koi-pond.jpg" width="200" alt="Autumn Forest Koi Pond"></a><br><a href="cases/autumn-forest-koi-pond.md">Autumn Forest Koi Pond</a> · 👍 74</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/poetry-pop-up-book"><img src="assets/thumbs/poetry-pop-up-book.jpg" width="200" alt="Classical Poetry 3D Pop-Up Book"></a><br><a href="cases/poetry-pop-up-book.md">Classical Poetry 3D Pop-Up Book</a> · 👍 71</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maple-birch-autumn-forest"><img src="assets/thumbs/maple-birch-autumn-forest.jpg" width="200" alt="Maple and Birch Forest at Peak Autumn"></a><br><a href="cases/maple-birch-autumn-forest.md">Maple and Birch Forest at Peak Autumn</a> · 👍 66</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kintsugi-glowing-bowl"><img src="assets/thumbs/kintsugi-glowing-bowl.jpg" width="200" alt="Kintsugi Glowing Bowl"></a><br><a href="cases/kintsugi-glowing-bowl.md">Kintsugi Glowing Bowl</a> · 👍 59</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-pelican-bicycle-city"><img src="assets/thumbs/3d-pelican-bicycle-city.jpg" width="200" alt="3D Pelican Riding a Bicycle Through a City"></a><br><a href="cases/3d-pelican-bicycle-city.md">3D Pelican Riding a Bicycle Through a City</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oil-painting-autumn-kite"><img src="assets/thumbs/oil-painting-autumn-kite.jpg" width="200" alt="Oil-Painting Autumn Kite Walk"></a><br><a href="cases/oil-painting-autumn-kite.md">Oil-Painting Autumn Kite Walk</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/open-city-street-game"><img src="assets/thumbs/open-city-street-game.jpg" width="200" alt="Open City Street Game"></a><br><a href="cases/open-city-street-game.md">Open City Street Game</a> · 👍 45</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/how-to-be-great-film"><img src="assets/thumbs/how-to-be-great-film.jpg" width="200" alt="&quot;How to Be Great&quot; Short Film"></a><br><a href="cases/how-to-be-great-film.md">&quot;How to Be Great&quot; Short Film</a> · 👍 39</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-bike-qoder"><img src="assets/thumbs/svg-pelican-bike-qoder.jpg" width="200" alt="SVG Pelican Riding a Bike"></a><br><a href="cases/svg-pelican-bike-qoder.md">SVG Pelican Riding a Bike</a> · 👍 39</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jiangnan-water-town-night"><img src="assets/thumbs/jiangnan-water-town-night.jpg" width="200" alt="Jiangnan Water Town Night Scene"></a><br><a href="cases/jiangnan-water-town-night.md">Jiangnan Water Town Night Scene</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-cyberpunk-city"><img src="assets/thumbs/threejs-cyberpunk-city.jpg" width="200" alt="Three.js Cyberpunk City"></a><br><a href="cases/threejs-cyberpunk-city.md">Three.js Cyberpunk City</a> · 👍 21</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-kinetic-visuals"><img src="assets/thumbs/pelican-bicycle-kinetic-visuals.jpg" width="200" alt="Pelican Bicycle and Kinetic Visuals"></a><br><a href="cases/pelican-bicycle-kinetic-visuals.md">Pelican Bicycle and Kinetic Visuals</a> · 👍 15</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cat-wizard-slime-game"><img src="assets/thumbs/cat-wizard-slime-game.jpg" width="200" alt="Cat Wizard vs Slimes"></a><br><a href="cases/cat-wizard-slime-game.md">Cat Wizard vs Slimes</a> · 👍 14</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-svg-pelican-page"><img src="assets/thumbs/interactive-svg-pelican-page.jpg" width="200" alt="Interactive SVG Pelican Page"></a><br><a href="cases/interactive-svg-pelican-page.md">Interactive SVG Pelican Page</a> · 👍 10</td>
+</tr>
 </table>
 
-## Comparisons (4)
+## Comparisons (7)
 
 Qwen 4 Max (Preview) side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -41,6 +64,11 @@ Qwen 4 Max (Preview) side by side with other models. Each comparison also appear
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-shot-isometric-3d-world"><img src="assets/thumbs/one-shot-isometric-3d-world.jpg" width="200" alt="One-Shot Isometric 3D World"></a><br><a href="comparisons/one-shot-isometric-3d-world.md">One-Shot Isometric 3D World</a> · 👍 102</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neural-walker-evolution-comparison"><img src="assets/thumbs/neural-walker-evolution-comparison.jpg" width="200" alt="Neural Network Walkers Learning to Walk"></a><br><a href="comparisons/neural-walker-evolution-comparison.md">Neural Network Walkers Learning to Walk</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-qwen4-max-floating-islands"><img src="assets/thumbs/minimax-m4-vs-qwen4-max-floating-islands.jpg" width="200" alt="Floating Islands: MiniMax M4 vs Qwen 4 Max"></a><br><a href="comparisons/minimax-m4-vs-qwen4-max-floating-islands.md">Floating Islands: MiniMax M4 vs Qwen 4 Max</a> · 👍 54</td>
 </tr>
 </table>
 
