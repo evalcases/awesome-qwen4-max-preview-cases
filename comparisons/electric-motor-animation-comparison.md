@@ -1,6 +1,6 @@
 # Electric Motor Animation Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/electric-motor-animation-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/electric-motor-animation-comparison
 
 Three models animate how an electric motor works, with magnetic fields and current; Hydrogen's version has the most realistic 3D magnet and commutator.
 
@@ -33,6 +33,6 @@ create a very realistic animation of how an electric motor works showing everyth
 > Qwen 4 Max offered the richest lab dashboard, adding a physical DC battery, live waveform graph, and friction controls though its dense glowing overlays crowded the center. Qwen 3.8 Max had the simplest 3D scene but stood out for its helpful synchronized 2D schematic view.
 
 ---
-[Original post](https://x.com/analogalok/status/2122221106304352257) by @analogalok · added to VibeBench on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/electric-motor-animation-comparison)
+[Original post](https://x.com/analogalok/status/2122221106304352257) by @analogalok · added to EvalCases on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/electric-motor-animation-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Exploded 3D Electric Motor
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/exploded-electric-motor
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/exploded-electric-motor
 
 A clickable, labeled exploded 3D view of an electric motor with every part separated, built from one prompt and two follow-ups.
 
@@ -14,13 +14,13 @@ A clickable, labeled exploded 3D view of an electric motor with every part separ
 
 ## Output
 
-[![Exploded 3D Electric Motor — watch on VibeBench](https://files.evalcases.com/cases/exploded-electric-motor/video-1-poster-e80926d84166.jpg)](https://www.evalcases.com/cases/exploded-electric-motor)
+[![Exploded 3D Electric Motor — watch on EvalCases](https://files.evalcases.com/cases/exploded-electric-motor/video-1-poster-e80926d84166.jpg)](https://www.evalcases.com/cases/exploded-electric-motor)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/exploded-electric-motor)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/exploded-electric-motor)
 
 **Note:** Via @Ubermenscchh on X. One prompt, two follow-ups.
 
 ---
-[Original post](https://x.com/Ubermenscchh/status/2123049287148011648) by @Ubermenscchh · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/exploded-electric-motor)
+[Original post](https://x.com/Ubermenscchh/status/2123049287148011648) by @Ubermenscchh · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/exploded-electric-motor)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

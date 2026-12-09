@@ -1,6 +1,6 @@
 # One-Shot Isometric 3D World
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/one-shot-isometric-3d-world
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/one-shot-isometric-3d-world
 
 A one-shot isometric 3D island world, where the GA model's buildings and small props come out without the gaps seen in the preview.
 
@@ -14,9 +14,9 @@ A one-shot isometric 3D island world, where the GA model's buildings and small p
 
 ## Side-by-side output
 
-[![One-Shot Isometric 3D World — watch on VibeBench](https://files.evalcases.com/cases/one-shot-isometric-3d-world/video-1-poster-c414294be7a4.jpg)](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
+[![One-Shot Isometric 3D World — watch on EvalCases](https://files.evalcases.com/cases/one-shot-isometric-3d-world/video-1-poster-c414294be7a4.jpg)](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
 
 ## What the author said
 
@@ -31,6 +31,6 @@ A one-shot isometric 3D island world, where the GA model's buildings and small p
 > More results and side by side comparison coming !!
 
 ---
-[Original post](https://x.com/ItsmeAjayKV/status/2122207033885933633) by @ItsmeAjayKV · added to VibeBench on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
+[Original post](https://x.com/ItsmeAjayKV/status/2122207033885933633) by @ItsmeAjayKV · added to EvalCases on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/one-shot-isometric-3d-world)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

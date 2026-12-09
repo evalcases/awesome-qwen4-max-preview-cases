@@ -1,6 +1,6 @@
 # Gummy Worms Physics Simulation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/gummy-worms-physics
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/gummy-worms-physics
 
 Soft-body gummy worms with real physics, reached by iterating from a first prompt that produced 'minecraft spaghetti'.
 
@@ -14,13 +14,13 @@ Soft-body gummy worms with real physics, reached by iterating from a first promp
 
 ## Output
 
-[![Gummy Worms Physics Simulation — watch on VibeBench](https://files.evalcases.com/cases/gummy-worms-physics/video-1-poster-322b5ac5e0e8.jpg)](https://www.evalcases.com/cases/gummy-worms-physics)
+[![Gummy Worms Physics Simulation — watch on EvalCases](https://files.evalcases.com/cases/gummy-worms-physics/video-1-poster-322b5ac5e0e8.jpg)](https://www.evalcases.com/cases/gummy-worms-physics)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/gummy-worms-physics)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gummy-worms-physics)
 
 **Note:** Via @semichenkko on X. Video shows the first-prompt result and the final iteration.
 
 ---
-[Original post](https://x.com/semichenkko/status/2122726818335871041) by @semichenkko · added to VibeBench on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/gummy-worms-physics)
+[Original post](https://x.com/semichenkko/status/2122726818335871041) by @semichenkko · added to EvalCases on 2026-11-17 · [View on evalcases.com](https://www.evalcases.com/cases/gummy-worms-physics)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

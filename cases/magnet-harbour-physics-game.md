@@ -1,6 +1,6 @@
 # Magnet Harbour Physics Game
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/magnet-harbour-physics-game
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/magnet-harbour-physics-game
 
 A playable 3D physics game built from a concept image and a brief, with the rules changed midway to test how the model handles a moving target.
 
@@ -13,13 +13,13 @@ A playable 3D physics game built from a concept image and a brief, with the rule
 
 ## Output
 
-[![Magnet Harbour Physics Game — watch on VibeBench](https://files.evalcases.com/cases/magnet-harbour-physics-game/video-1-poster-0b10cddc65e6.jpg)](https://www.evalcases.com/cases/magnet-harbour-physics-game)
+[![Magnet Harbour Physics Game — watch on EvalCases](https://files.evalcases.com/cases/magnet-harbour-physics-game/video-1-poster-0b10cddc65e6.jpg)](https://www.evalcases.com/cases/magnet-harbour-physics-game)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/magnet-harbour-physics-game)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/magnet-harbour-physics-game)
 
 **Note:** Via @mhdfaran on X. Built from a concept image plus a brief; rules changed halfway through.
 
 ---
-[Original post](https://x.com/mhdfaran/status/2122988988587987059) by @mhdfaran · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/magnet-harbour-physics-game)
+[Original post](https://x.com/mhdfaran/status/2122988988587987059) by @mhdfaran · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/magnet-harbour-physics-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Interactive Black Hole Simulation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/interactive-black-hole-simulation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/interactive-black-hole-simulation
 
 An interactive 3D black hole with a glowing accretion disk and adjustable mass, temperature, lighting and effects, generated from one prompt in 26 minutes.
 
@@ -14,15 +14,15 @@ An interactive 3D black hole with a glowing accretion disk and adjustable mass, 
 
 ## Output
 
-[![Interactive Black Hole Simulation — watch on VibeBench](https://files.evalcases.com/cases/interactive-black-hole-simulation/video-1-poster-26d20fbe39ff.jpg)](https://www.evalcases.com/cases/interactive-black-hole-simulation)
+[![Interactive Black Hole Simulation — watch on EvalCases](https://files.evalcases.com/cases/interactive-black-hole-simulation/video-1-poster-26d20fbe39ff.jpg)](https://www.evalcases.com/cases/interactive-black-hole-simulation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/interactive-black-hole-simulation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/interactive-black-hole-simulation)
 
 **Run metrics:** total 1560.0s
 
 **Note:** Via @AliceInfoAi on X. One prompt, about 26 minutes.
 
 ---
-[Original post](https://x.com/AliceInfoAi/status/2123018176510451735) by @AliceInfoAi · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/interactive-black-hole-simulation)
+[Original post](https://x.com/AliceInfoAi/status/2123018176510451735) by @AliceInfoAi · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/interactive-black-hole-simulation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

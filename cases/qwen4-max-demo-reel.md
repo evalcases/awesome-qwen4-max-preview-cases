@@ -1,6 +1,6 @@
 # Qwen 4 Max Demo Reel
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/qwen4-max-demo-reel
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/qwen4-max-demo-reel
 
 A montage of many demos the author ran with Qwen 4 Max during its release week.
 
@@ -13,13 +13,13 @@ A montage of many demos the author ran with Qwen 4 Max during its release week.
 
 ## Output
 
-[![Qwen 4 Max Demo Reel — watch on VibeBench](https://files.evalcases.com/cases/qwen4-max-demo-reel/video-1-poster-d28ea9d3ad2f.jpg)](https://www.evalcases.com/cases/qwen4-max-demo-reel)
+[![Qwen 4 Max Demo Reel — watch on EvalCases](https://files.evalcases.com/cases/qwen4-max-demo-reel/video-1-poster-d28ea9d3ad2f.jpg)](https://www.evalcases.com/cases/qwen4-max-demo-reel)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/qwen4-max-demo-reel)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/qwen4-max-demo-reel)
 
 **Note:** Via @loktar00 on X. Author notes the model is very token-efficient.
 
 ---
-[Original post](https://x.com/loktar00/status/2122232702892232866) by @loktar00 · added to VibeBench on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/qwen4-max-demo-reel)
+[Original post](https://x.com/loktar00/status/2122232702892232866) by @loktar00 · added to EvalCases on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/qwen4-max-demo-reel)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._

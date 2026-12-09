@@ -1,6 +1,6 @@
 # Spinning 3D Earth
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/spinning-3d-earth
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/spinning-3d-earth
 
 A 3D Earth spinning in space with a time-and-orbit control panel, generated from one prompt with the stealth Qwen4-Max-Preview in Qoder.
 
@@ -14,13 +14,13 @@ A 3D Earth spinning in space with a time-and-orbit control panel, generated from
 
 ## Output
 
-[![Spinning 3D Earth — watch on VibeBench](https://files.evalcases.com/cases/spinning-3d-earth/poster-745e67a3960b.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
+[![Spinning 3D Earth — watch on EvalCases](https://files.evalcases.com/cases/spinning-3d-earth/poster-745e67a3960b.jpg)](https://www.evalcases.com/cases/spinning-3d-earth)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/spinning-3d-earth)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/spinning-3d-earth)
 
 **Note:** Via @iamfakhrealam on X. Qwen4-Max-Preview in Qoder, one prompt.
 
 ---
-[Original post](https://x.com/iamfakhrealam/status/2121996471830818966) by @iamfakhrealam · added to VibeBench on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/spinning-3d-earth)
+[Original post](https://x.com/iamfakhrealam/status/2121996471830818966) by @iamfakhrealam · added to EvalCases on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/spinning-3d-earth)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-qwen4-max-preview-cases/issues/new)._
