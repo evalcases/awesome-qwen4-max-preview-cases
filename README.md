@@ -5,7 +5,7 @@
 The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Alibaba Cloud  
-**Released:** 2026-11-11  
+**Released:** 2026-11-10  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
 
 ## Cases (27)
