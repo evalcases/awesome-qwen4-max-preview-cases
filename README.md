@@ -37,8 +37,8 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kintsugi-glowing-bowl"><img src="assets/thumbs/kintsugi-glowing-bowl.jpg" width="200" alt="Kintsugi Glowing Bowl"></a><br><a href="cases/kintsugi-glowing-bowl.md">Kintsugi Glowing Bowl</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-pelican-bicycle-city"><img src="assets/thumbs/3d-pelican-bicycle-city.jpg" width="200" alt="3D Pelican Riding a Bicycle Through a City"></a><br><a href="cases/3d-pelican-bicycle-city.md">3D Pelican Riding a Bicycle Through a City</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oil-painting-autumn-kite"><img src="assets/thumbs/oil-painting-autumn-kite.jpg" width="200" alt="Oil-Painting Autumn Kite Walk"></a><br><a href="cases/oil-painting-autumn-kite.md">Oil-Painting Autumn Kite Walk</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-pelican-bicycle-city"><img src="assets/thumbs/3d-pelican-bicycle-city.jpg" width="200" alt="3D Pelican Riding a Bicycle Through a City"></a><br><a href="cases/3d-pelican-bicycle-city.md">3D Pelican Riding a Bicycle Through a City</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/open-city-street-game"><img src="assets/thumbs/open-city-street-game.jpg" width="200" alt="Open City Street Game"></a><br><a href="cases/open-city-street-game.md">Open City Street Game</a> · 👍 45</td>
 </tr>
 <tr>
