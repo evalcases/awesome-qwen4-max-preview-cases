@@ -8,7 +8,7 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 **Released:** 2026-11-10  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
 
-## Cases (27)
+## Cases (25)
 
 <table>
 <tr>
@@ -48,8 +48,6 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-cyberpunk-city"><img src="assets/thumbs/threejs-cyberpunk-city.jpg" width="200" alt="Three.js Cyberpunk City"></a><br><a href="cases/threejs-cyberpunk-city.md">Three.js Cyberpunk City</a> · 👍 21</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-bicycle-kinetic-visuals"><img src="assets/thumbs/pelican-bicycle-kinetic-visuals.jpg" width="200" alt="Pelican Bicycle and Kinetic Visuals"></a><br><a href="cases/pelican-bicycle-kinetic-visuals.md">Pelican Bicycle and Kinetic Visuals</a> · 👍 15</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cat-wizard-slime-game"><img src="assets/thumbs/cat-wizard-slime-game.jpg" width="200" alt="Cat Wizard vs Slimes"></a><br><a href="cases/cat-wizard-slime-game.md">Cat Wizard vs Slimes</a> · 👍 14</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-svg-pelican-page"><img src="assets/thumbs/interactive-svg-pelican-page.jpg" width="200" alt="Interactive SVG Pelican Page"></a><br><a href="cases/interactive-svg-pelican-page.md">Interactive SVG Pelican Page</a> · 👍 10</td>
 </tr>
 </table>
