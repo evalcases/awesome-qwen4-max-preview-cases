@@ -5,7 +5,7 @@
 The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Alibaba Cloud  
-**Released:** 2026-11-10  
+**Released:** 2026-11-11  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
 
 ## Cases (25)
@@ -37,13 +37,13 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kintsugi-glowing-bowl"><img src="assets/thumbs/kintsugi-glowing-bowl.jpg" width="200" alt="Kintsugi Glowing Bowl"></a><br><a href="cases/kintsugi-glowing-bowl.md">Kintsugi Glowing Bowl</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oil-painting-autumn-kite"><img src="assets/thumbs/oil-painting-autumn-kite.jpg" width="200" alt="Oil-Painting Autumn Kite Walk"></a><br><a href="cases/oil-painting-autumn-kite.md">Oil-Painting Autumn Kite Walk</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-pelican-bicycle-city"><img src="assets/thumbs/3d-pelican-bicycle-city.jpg" width="200" alt="3D Pelican Riding a Bicycle Through a City"></a><br><a href="cases/3d-pelican-bicycle-city.md">3D Pelican Riding a Bicycle Through a City</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oil-painting-autumn-kite"><img src="assets/thumbs/oil-painting-autumn-kite.jpg" width="200" alt="Oil-Painting Autumn Kite Walk"></a><br><a href="cases/oil-painting-autumn-kite.md">Oil-Painting Autumn Kite Walk</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/open-city-street-game"><img src="assets/thumbs/open-city-street-game.jpg" width="200" alt="Open City Street Game"></a><br><a href="cases/open-city-street-game.md">Open City Street Game</a> · 👍 45</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/how-to-be-great-film"><img src="assets/thumbs/how-to-be-great-film.jpg" width="200" alt="&quot;How to Be Great&quot; Short Film"></a><br><a href="cases/how-to-be-great-film.md">&quot;How to Be Great&quot; Short Film</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-bike-qoder"><img src="assets/thumbs/svg-pelican-bike-qoder.jpg" width="200" alt="SVG Pelican Riding a Bike"></a><br><a href="cases/svg-pelican-bike-qoder.md">SVG Pelican Riding a Bike</a> · 👍 39</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/how-to-be-great-film"><img src="assets/thumbs/how-to-be-great-film.jpg" width="200" alt="&quot;How to Be Great&quot; Short Film"></a><br><a href="cases/how-to-be-great-film.md">&quot;How to Be Great&quot; Short Film</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jiangnan-water-town-night"><img src="assets/thumbs/jiangnan-water-town-night.jpg" width="200" alt="Jiangnan Water Town Night Scene"></a><br><a href="cases/jiangnan-water-town-night.md">Jiangnan Water Town Night Scene</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-cyberpunk-city"><img src="assets/thumbs/threejs-cyberpunk-city.jpg" width="200" alt="Three.js Cyberpunk City"></a><br><a href="cases/threejs-cyberpunk-city.md">Three.js Cyberpunk City</a> · 👍 21</td>
 </tr>
