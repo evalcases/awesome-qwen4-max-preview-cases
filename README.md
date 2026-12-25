@@ -8,6 +8,18 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 **Released:** 2026-11-11  
 **On EvalCases:** https://www.evalcases.com/models/qwen4-max-preview
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] Electric Motor Animation Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/electric-motor-animation-comparison)
+- **[Full prompt included] Gummy Worms Physics Simulation** — Qwen 4 Max (Preview) · Simulations & effects · [View & copy prompt](https://www.evalcases.com/cases/gummy-worms-physics)
+- **[Full prompt included] Pelican on a Zebra on a Horse SVG** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison)
+- **[Full prompt included] Interactive 3D AI Coding Agent Explainer** — Qwen 4 Max (Preview) · Interfaces & web · [View & copy prompt](https://www.evalcases.com/cases/ai-coding-agent-explainer-3d)
+- **[Full prompt included] Blender Ramen Stall Diorama** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/blender-ramen-stall-diorama)
+- **[Full prompt included] Jiangnan Water Town Night Scene** — Qwen 4 Max (Preview) · 3D worlds · [View & copy prompt](https://www.evalcases.com/cases/jiangnan-water-town-night)
+- **[Full prompt included] Interactive SVG Pelican Page** — Qwen 4 Max (Preview) · Interfaces & web · [View & copy prompt](https://www.evalcases.com/cases/interactive-svg-pelican-page)
+
 ## Cases (25)
 
 <table>
@@ -20,13 +32,13 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-grid-racer"><img src="assets/thumbs/neon-grid-racer.jpg" width="200" alt="Neon Grid Racing Game"></a><br><a href="cases/neon-grid-racer.md">Neon Grid Racing Game</a> · 👍 173</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunset-ship-scene-with-controls"><img src="assets/thumbs/sunset-ship-scene-with-controls.jpg" width="200" alt="Sunset Sailing Ship Scene"></a><br><a href="cases/sunset-ship-scene-with-controls.md">Sunset Sailing Ship Scene</a> · 👍 164</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gummy-worms-physics"><img src="assets/thumbs/gummy-worms-physics.jpg" width="200" alt="Gummy Worms Physics Simulation"></a><br><a href="cases/gummy-worms-physics.md">Gummy Worms Physics Simulation</a> · 👍 146</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gummy-worms-physics"><img src="assets/thumbs/gummy-worms-physics.jpg" width="200" alt="Gummy Worms Physics Simulation"></a><br><a href="cases/gummy-worms-physics.md">Gummy Worms Physics Simulation</a> · 👍 146<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/exploded-electric-motor"><img src="assets/thumbs/exploded-electric-motor.jpg" width="200" alt="Exploded 3D Electric Motor"></a><br><a href="cases/exploded-electric-motor.md">Exploded 3D Electric Motor</a> · 👍 137</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spinning-3d-earth"><img src="assets/thumbs/spinning-3d-earth.jpg" width="200" alt="Spinning 3D Earth"></a><br><a href="cases/spinning-3d-earth.md">Spinning 3D Earth</a> · 👍 130</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chip-benchmark-animation"><img src="assets/thumbs/chip-benchmark-animation.jpg" width="200" alt="Chip Benchmark Animation"></a><br><a href="cases/chip-benchmark-animation.md">Chip Benchmark Animation</a> · 👍 111</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-coding-agent-explainer-3d"><img src="assets/thumbs/ai-coding-agent-explainer-3d.jpg" width="200" alt="Interactive 3D AI Coding Agent Explainer"></a><br><a href="cases/ai-coding-agent-explainer-3d.md">Interactive 3D AI Coding Agent Explainer</a> · 👍 110</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-coding-agent-explainer-3d"><img src="assets/thumbs/ai-coding-agent-explainer-3d.jpg" width="200" alt="Interactive 3D AI Coding Agent Explainer"></a><br><a href="cases/ai-coding-agent-explainer-3d.md">Interactive 3D AI Coding Agent Explainer</a> · 👍 110<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/v8-engine-cutaway-sim"><img src="assets/thumbs/v8-engine-cutaway-sim.jpg" width="200" alt="V8 Engine Cutaway Simulation"></a><br><a href="cases/v8-engine-cutaway-sim.md">V8 Engine Cutaway Simulation</a> · 👍 102</td>
 </tr>
 <tr>
@@ -44,11 +56,11 @@ The best real-world Qwen 4 Max (Preview) outputs people posted, picked by [EvalC
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/svg-pelican-bike-qoder"><img src="assets/thumbs/svg-pelican-bike-qoder.jpg" width="200" alt="SVG Pelican Riding a Bike"></a><br><a href="cases/svg-pelican-bike-qoder.md">SVG Pelican Riding a Bike</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/how-to-be-great-film"><img src="assets/thumbs/how-to-be-great-film.jpg" width="200" alt="&quot;How to Be Great&quot; Short Film"></a><br><a href="cases/how-to-be-great-film.md">&quot;How to Be Great&quot; Short Film</a> · 👍 39</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jiangnan-water-town-night"><img src="assets/thumbs/jiangnan-water-town-night.jpg" width="200" alt="Jiangnan Water Town Night Scene"></a><br><a href="cases/jiangnan-water-town-night.md">Jiangnan Water Town Night Scene</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jiangnan-water-town-night"><img src="assets/thumbs/jiangnan-water-town-night.jpg" width="200" alt="Jiangnan Water Town Night Scene"></a><br><a href="cases/jiangnan-water-town-night.md">Jiangnan Water Town Night Scene</a> · 👍 29<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-cyberpunk-city"><img src="assets/thumbs/threejs-cyberpunk-city.jpg" width="200" alt="Three.js Cyberpunk City"></a><br><a href="cases/threejs-cyberpunk-city.md">Three.js Cyberpunk City</a> · 👍 21</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-svg-pelican-page"><img src="assets/thumbs/interactive-svg-pelican-page.jpg" width="200" alt="Interactive SVG Pelican Page"></a><br><a href="cases/interactive-svg-pelican-page.md">Interactive SVG Pelican Page</a> · 👍 10</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/interactive-svg-pelican-page"><img src="assets/thumbs/interactive-svg-pelican-page.jpg" width="200" alt="Interactive SVG Pelican Page"></a><br><a href="cases/interactive-svg-pelican-page.md">Interactive SVG Pelican Page</a> · 👍 10<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
@@ -58,9 +70,9 @@ Qwen 4 Max (Preview) side by side with other models. Each comparison also appear
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/electric-motor-animation-comparison"><img src="assets/thumbs/electric-motor-animation-comparison.jpg" width="200" alt="Electric Motor Animation Comparison"></a><br><a href="comparisons/electric-motor-animation-comparison.md">Electric Motor Animation Comparison</a> · 👍 497</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/electric-motor-animation-comparison"><img src="assets/thumbs/electric-motor-animation-comparison.jpg" width="200" alt="Electric Motor Animation Comparison"></a><br><a href="comparisons/electric-motor-animation-comparison.md">Electric Motor Animation Comparison</a> · 👍 497<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison"><img src="assets/thumbs/pelican-zebra-horse-svg-comparison.jpg" width="200" alt="Pelican on a Zebra on a Horse SVG"></a><br><a href="comparisons/pelican-zebra-horse-svg-comparison.md">Pelican on a Zebra on a Horse SVG</a> · 👍 133<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/blender-ramen-stall-diorama"><img src="assets/thumbs/blender-ramen-stall-diorama.jpg" width="200" alt="Blender Ramen Stall Diorama"></a><br><a href="comparisons/blender-ramen-stall-diorama.md">Blender Ramen Stall Diorama</a> · 👍 105<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-shot-isometric-3d-world"><img src="assets/thumbs/one-shot-isometric-3d-world.jpg" width="200" alt="One-Shot Isometric 3D World"></a><br><a href="comparisons/one-shot-isometric-3d-world.md">One-Shot Isometric 3D World</a> · 👍 102</td>
 </tr>
 <tr>
